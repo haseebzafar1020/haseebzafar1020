@@ -1,117 +1,132 @@
-<div align="center">
+# Haseeb Zafar
 
-# Hi, I'm Haseeb Zafar 👋
+### Backend Software Engineer | Full-Stack Developer | AI Automation Enthusiast
 
-### Backend Software Engineer | Node.js • Express.js • PostgreSQL • REST APIs
+Building practical software solutions, scalable backend systems, and exploring AI-powered automation.
 
-Computer Science student at **SMIU**, Karachi (graduating May 2027), building backend systems and learning AI automation.
+\<p align="center">   \<a href="[https://linkedin.com/in/haseeb-zafar-33b043299](https://linkedin.com/in/haseeb-zafar-33b043299)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:haseebmalikgoto\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/haseebzafar1020](https://github.com/haseebzafar1020)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-haseeb--zafar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/haseeb-zafar-33b043299)
-[![Email](https://img.shields.io/badge/Email-haseebmalikgoto@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haseebmalikgoto@gmail.com)
-![Location](https://img.shields.io/badge/Karachi-Pakistan-1F3A5F?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Open to Work](https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--Level-2EA44F?style=for-the-badge)
-
-</div>
+\<p align="center">   📍 Karachi, Pakistan \&nbsp; • \&nbsp; 🎓 BS Computer Science, SMIU \&nbsp; • \&nbsp; 🎯 Graduating May 2027 \</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 BS Computer Science at **Sindh Madressatul Islam University (SMIU)**, expected May 2027
-- 🛠️ I build backend systems with **Node.js, Express.js and PostgreSQL**: REST APIs, relational database design, JWT authentication and role-based access control
-- 🏦 Interned onsite at **Soneri Bank (IT Unit)** and remotely at **Developer Hup Corporation** as a software developer
-- 🤖 Currently learning **AI automation with n8n** and **Large Language Models (LLMs)**
-- 🧠 Solved 50+ Data Structures and Algorithms problems on LeetCode, HackerRank and my local machine
-- 🎯 Looking for **internship and entry-level backend or full-stack roles**
+I'm a Computer Science student at **Sindh Madressatul Islam University (SMIU), Karachi**, passionate about backend engineering, full-stack development, and emerging AI technologies.
+
+- 💻 Developing backend systems using **Node.js, Express.js, and PostgreSQL**.
+- 🔌 Building RESTful APIs, database architectures, and authentication systems.
+- 🏗️ Currently developing **BizFlow**, a full-stack ERP system for small businesses.
+- 🤖 Exploring AI automation, n8n, and Large Language Models (LLMs).
+- 🧠 Solved 50+ Data Structures and Algorithms problems across LeetCode, HackerRank, and local practice.
+- 💼 Previous internship experience at Soneri Bank and Developer Hup Corporation.
+- 🚀 Open to software engineering internships and entry-level opportunities.
 
 ---
 
-## 🧰 Tech Stack
+## 🛠️ Technical Skills
 
-**Backend**
+### Backend Development
 
-![Node.js](https://skillicons.dev/icons?i=nodejs,express,postman,nginx,dotnet)
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,postman](https://skillicons.dev/icons?i=nodejs,express,postman)" /> \</p>
 
-**Frontend**
+### Frontend Development
 
-![Frontend](https://skillicons.dev/icons?i=react,js,html,css)
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,js,html,css](https://skillicons.dev/icons?i=react,js,html,css)" /> \</p>
 
-**Databases**
+### Databases
 
-![Databases](https://skillicons.dev/icons?i=postgres,mysql)
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql](https://skillicons.dev/icons?i=postgres,mysql)" /> \</p>
 
-**Languages**
+### Programming Languages
 
-![Languages](https://skillicons.dev/icons?i=js,python,java,cpp,cs)
+\<p>   \<img src="[https://skillicons.dev/icons?i=js,python,java,cpp,cs](https://skillicons.dev/icons?i=js,python,java,cpp,cs)" /> \</p>
 
-**Tools**
+### Tools & Technologies
 
-![Tools](https://skillicons.dev/icons?i=git,github,docker,vscode)
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,vscode,nginx](https://skillicons.dev/icons?i=git,github,docker,vscode,nginx)" /> \</p>
+
+### Currently Exploring
+
+- AI Automation with n8n
+- Large Language Models (LLMs)
+- AI-powered business applications
 
 ---
 
 ## 🚀 Featured Project
 
-### BizFlow: Small Business Management System *(In Development)*
+### BizFlow — Small Business Management System
 
-A full-stack, ERP-style web app for small-business operations.
+**Status: In Development 🚧**
 
-- 📦 Inventory, sales, purchases, invoices and payments in one system
-- 🗄️ Relational **PostgreSQL** schema with REST APIs for core business logic
-- 🔐 **JWT** authentication and role-based employee access control
-- 🔄 Inventory updates linked to sales and purchase transactions to keep stock consistent
+A full-stack ERP application designed to help small businesses manage their daily operations through a centralized management system.
 
-**Stack:** React • Node.js • Express.js • PostgreSQL
+**Key Modules**
 
-<!-- Replace the link below with your real BizFlow repository URL -->
-[View repository →](https://github.com/haseebzafar1020?tab=repositories)
+- 📦 Inventory & Stock Management
+- 🧾 Invoice Management
+- 💰 Sales Management
+- 🛒 Purchase Management
+- 🏦 Banking Management
+- 💳 Payments Management
+- 📊 Business Analytics
+- 🔐 Authentication & Role-Based Access Control
+
+**Technology Stack**
+
+`React.js` `Node.js` `Express.js` `PostgreSQL`
+
+**Project Repository:**
+[🔗 Explore BizFlow ERP on GitHub](https://github.com/haseebzafar1020/BizFlow-ERP)
 
 ---
 
 ## 📂 Other Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| **Student Attendance System** | Web-based attendance tracking with a dashboard | HTML, CSS, JavaScript, MySQL |
-| **HM College Website** | Responsive, multi-page college website (mobile-first) | HTML, CSS, JavaScript |
+| Project                   | Description                                  | Technologies                 |
+| ------------------------- | -------------------------------------------- | ---------------------------- |
+| Student Attendance System | Web-based attendance tracking with dashboard | HTML, CSS, JavaScript, MySQL |
+| HM College Website        | Responsive multi-page college website        | HTML, CSS, JavaScript        |
 
 ---
 
-## 💼 Experience
+## 💼 Professional Experience
 
-| Role | Organization | Mode | Year |
-|---|---|---|---|
-| IT Intern | Soneri Bank, IT Unit | Onsite | 2026 |
-| Software Developer Intern | Developer Hup Corporation, Karachi | Remote | 2026 |
-| Mathematics and Computer Science Teacher | Seerat Public School, Karachi | Onsite | 2023 to 2025 |
+| Position                               | Organization              | Work Mode | Year      |
+| -------------------------------------- | ------------------------- | --------- | --------- |
+| IT Intern                              | Soneri Bank – IT Unit     | Onsite    | 2026      |
+| Software Developer Intern              | Developer Hup Corporation | Remote    | 2026      |
+| Mathematics & Computer Science Teacher | Seerat Public School      | Onsite    | 2023–2025 |
 
 ---
 
 ## 📜 Certifications
 
-- **Prompt Engineering: Shaping Better AI Responses** | IBM
+- **Prompt Engineering: Shaping Better AI Responses** — IBM
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-<div align="center">
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=haseebzafar1020&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=haseebzafar1020\&show_icons=true\&hide_border=true\&theme=transparent)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=haseebzafar1020&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=haseebzafar1020\&layout=compact\&hide_border=true\&theme=transparent)" /> \</p>
 
-![Haseeb's GitHub stats](https://github-readme-stats.vercel.app/api?username=haseebzafar1020&show_icons=true&theme=default&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=haseebzafar1020&layout=compact&theme=default&hide_border=true)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=haseebzafar1020&hide_border=true)
-
-</div>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=haseebzafar1020&hide_border=true&theme=transparent](https://streak-stats.demolab.com/?user=haseebzafar1020\&hide_border=true\&theme=transparent)" /> \</p>
 
 ---
 
-## 📫 Let's Connect
+## 🤝 Let's Connect
 
-Open to internships and entry-level opportunities. Feel free to reach out by [email](mailto:haseebmalikgoto@gmail.com) or on [LinkedIn](https://linkedin.com/in/haseeb-zafar-33b043299).
+I'm interested in connecting with developers, engineers, and technology professionals.
 
-<div align="center">
+Open to **Backend Development, Full-Stack Development, and Software Engineering Internship opportunities**.
 
-⭐ Thanks for visiting my profile!
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/haseeb-zafar-33b043299](https://linkedin.com/in/haseeb-zafar-33b043299)">LinkedIn\</a> •
+&#x20; \<a href="mailto\:haseebmalikgoto\@gmail.com">Email\</a> •
+&#x20; \<a href="[https://github.com/haseebzafar1020](https://github.com/haseebzafar1020)">GitHub\</a>
+\</p>
 
-</div>
+\<p align="center">
+&#x20; \<i>Always learning. Always building. Always improving.\</i>
+\</p>
