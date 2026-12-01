@@ -1,30 +1,117 @@
-<h1 align="center">Hi 👋, I'm Haseeb Zafar</h1>
-<h3 align="center">A passionate frontend developer from Pakistan</h3>
-<img src="https://png.pngtree.com/png-vector/20240320/ourmid/pngtree-coding-clipart-guy-in-glasses-computer-tech-cartoon-vector-illustration-png-image_11957889.png" width="450px" align="right" alt="">
-- 🌱 I’m currently learning **DSA,Web development**
+<div align="center">
 
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/haseeb-zafar-33b043299](https://www.linkedin.com/in/haseeb-zafar-33b043299)
+# Hi, I'm Haseeb Zafar 👋
 
-- 💬 Ask me about **C++,DSA,HTML,CSS,Javascript**
+### Backend Software Engineer | Node.js • Express.js • PostgreSQL • REST APIs
 
-- 📫 How to reach me **haseebmalikgoto@gmail.com**
+Computer Science student at **SMIU**, Karachi (graduating May 2027), building backend systems and learning AI automation.
 
-- ⚡ Fun fact **🧑‍💻 I drink more chai ☕ than I write semicolon;**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-haseeb--zafar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/haseeb-zafar-33b043299)
+[![Email](https://img.shields.io/badge/Email-haseebmalikgoto@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:haseebmalikgoto@gmail.com)
+![Location](https://img.shields.io/badge/Karachi-Pakistan-1F3A5F?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Open to Work](https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--Level-2EA44F?style=for-the-badge)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/http://twitter.com/@haseeb170264211" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="http://twitter.com/@haseeb170264211" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/haseeb-zafar-33b043299" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/haseeb-zafar-33b043299" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/share/19phbvssa1/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/share/19phbvssa1/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/haseeb_malik_officail?igsh=mwy5cm5ycgn4a3nz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/haseeb_malik_officail?igsh=mwy5cm5ycgn4a3nz" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://youtube.com/@haseeb_malik126?si=uqxzlyehrp8l8ih7" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://youtube.com/@haseeb_malik126?si=uqxzlyehrp8l8ih7" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=haseebzafar1020&show_icons=true&locale=en&layout=compact" alt="haseebzafar1020" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=haseebzafar1020&show_icons=true&locale=en" alt="haseebzafar1020" /></p>
+- 🎓 BS Computer Science at **Sindh Madressatul Islam University (SMIU)**, expected May 2027
+- 🛠️ I build backend systems with **Node.js, Express.js and PostgreSQL**: REST APIs, relational database design, JWT authentication and role-based access control
+- 🏦 Interned onsite at **Soneri Bank (IT Unit)** and remotely at **Developer Hup Corporation** as a software developer
+- 🤖 Currently learning **AI automation with n8n** and **Large Language Models (LLMs)**
+- 🧠 Solved 50+ Data Structures and Algorithms problems on LeetCode, HackerRank and my local machine
+- 🎯 Looking for **internship and entry-level backend or full-stack roles**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=haseebzafar1020&" alt="haseebzafar1020" /></p>
+---
+
+## 🧰 Tech Stack
+
+**Backend**
+
+![Node.js](https://skillicons.dev/icons?i=nodejs,express,postman,nginx,dotnet)
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=react,js,html,css)
+
+**Databases**
+
+![Databases](https://skillicons.dev/icons?i=postgres,mysql)
+
+**Languages**
+
+![Languages](https://skillicons.dev/icons?i=js,python,java,cpp,cs)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,vscode)
+
+---
+
+## 🚀 Featured Project
+
+### BizFlow: Small Business Management System *(In Development)*
+
+A full-stack, ERP-style web app for small-business operations.
+
+- 📦 Inventory, sales, purchases, invoices and payments in one system
+- 🗄️ Relational **PostgreSQL** schema with REST APIs for core business logic
+- 🔐 **JWT** authentication and role-based employee access control
+- 🔄 Inventory updates linked to sales and purchase transactions to keep stock consistent
+
+**Stack:** React • Node.js • Express.js • PostgreSQL
+
+<!-- Replace the link below with your real BizFlow repository URL -->
+[View repository →](https://github.com/haseebzafar1020?tab=repositories)
+
+---
+
+## 📂 Other Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| **Student Attendance System** | Web-based attendance tracking with a dashboard | HTML, CSS, JavaScript, MySQL |
+| **HM College Website** | Responsive, multi-page college website (mobile-first) | HTML, CSS, JavaScript |
+
+---
+
+## 💼 Experience
+
+| Role | Organization | Mode | Year |
+|---|---|---|---|
+| IT Intern | Soneri Bank, IT Unit | Onsite | 2026 |
+| Software Developer Intern | Developer Hup Corporation, Karachi | Remote | 2026 |
+| Mathematics and Computer Science Teacher | Seerat Public School, Karachi | Onsite | 2023 to 2025 |
+
+---
+
+## 📜 Certifications
+
+- **Prompt Engineering: Shaping Better AI Responses** | IBM
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Haseeb's GitHub stats](https://github-readme-stats.vercel.app/api?username=haseebzafar1020&show_icons=true&theme=default&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=haseebzafar1020&layout=compact&theme=default&hide_border=true)
+
+![GitHub streak](https://streak-stats.demolab.com/?user=haseebzafar1020&hide_border=true)
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+Open to internships and entry-level opportunities. Feel free to reach out by [email](mailto:haseebmalikgoto@gmail.com) or on [LinkedIn](https://linkedin.com/in/haseeb-zafar-33b043299).
+
+<div align="center">
+
+⭐ Thanks for visiting my profile!
+
+</div>
